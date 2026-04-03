@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Army Controlling Browser Game</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero">
+        <p class="eyebrow">Army Controlling Browser Game</p>
+        <h1>Campaign Loop Prototype</h1>
+        <p class="hero-copy">
+          State machine scaffold for a static browser strategy game with battles,
+          shops, rests, and custom soldier builds.
+        </p>
+      </header>
+
+      <main class="layout">
+        <section class="panel">
+          <div id="app"></div>
+        </section>
+
+        <aside class="panel panel-sidebar">
+          <h2>Architecture</h2>
+          <ul class="architecture-list">
+            <li>Top-level app state machine</li>
+            <li>Fixed-step simulation loop shell</li>
+            <li>Campaign progression generator</li>
+            <li>Factory decoder for soldier templates</li>
+          </ul>
+        </aside>
+      </main>
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
